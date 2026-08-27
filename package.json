@@ -1,0 +1,12 @@
+{
+  "name": "wanderlust-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wanderlust application root runner",
+  "scripts": {
+    "start": "npm start --prefix frontend",
+    "frontend": "npm start --prefix frontend",
+    "backend": "node backend/app.js",
+    "build": "npm run build --prefix frontend"
+  }
+}
